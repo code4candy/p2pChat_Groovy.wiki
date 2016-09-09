@@ -1,4 +1,5 @@
 Welcome to the p2pChat_Groovy wiki!
+
 **Sammlung von Anforderungen:**
 
 * Als User möchte ich mit meinen Freundinnen chatten können, um Nachrichten (Text, Bild, Video, Datei) austauschen zu können.
